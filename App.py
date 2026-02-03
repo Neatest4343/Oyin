@@ -39,7 +39,7 @@ if "button_shift" not in st.session_state:
     st.session_state.button_shift = random.randint(1, 3)
 
 # ------------------ App ------------------
-st.markdown("<div class='big'>💖 Hey Oyin 😊</div>", unsafe_allow_html=True)
+st.markdown("<div class='big'>💖 Hey Oyin Werey😊</div>", unsafe_allow_html=True)
 
 if not st.session_state.accepted:
     st.markdown("<div class='soft'>Will you be my Val? 🌹</div>", unsafe_allow_html=True)
@@ -116,5 +116,6 @@ else:
 
     st.image(img)
     st.caption("You can screenshot or download this card 📷")
+
 
     st.markdown("💝 Made with creativity, courage, and code.")
